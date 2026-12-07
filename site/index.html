@@ -17,6 +17,7 @@
         <span>Colonel Hans</span>
       </a>
       <nav aria-label="Primary navigation">
+        <a class="nav-link" href="terms.html">Terms of Service</a>
         <a class="nav-link" href="#contact">Contact</a>
         <a class="button button-small" href="#policy">Read policy</a>
       </nav>
@@ -30,7 +31,7 @@
           <p class="eyebrow">Colonel Hans · Discord bot</p>
           <h1>Privacy Policy</h1>
           <p class="hero-copy">A clear explanation of what Colonel Hans processes, why it is needed, and how server members and administrators can request help.</p>
-          <p class="updated">Last updated: <strong>[REPLACE BEFORE PUBLISHING]</strong></p>
+          <p class="updated">Last updated: <strong>December 3, 2026</strong></p>
         </div>
         <aside class="hero-card" aria-label="Policy summary">
           <span class="shield" aria-hidden="true">◆</span>
@@ -64,7 +65,6 @@
           <h2>Introduction</h2>
           <p>Colonel Hans is a multipurpose Discord bot built with Node.js and Discord.js. It can support community administration, verification alerts, moderation workflows, voice-channel monitoring, direct-message relay, and other server-configured commands.</p>
           <p>This policy explains how the bot processes information when it is installed in or used on a Discord server. It applies to server members, visitors who interact with the bot, and server administrators who configure it. Discord also processes information under its own policies and terms.</p>
-          <div class="notice"><strong>Owner review required:</strong> Replace every bracketed placeholder on this page and confirm the operational details before publishing.</div>
         </section>
 
         <section id="information">
@@ -113,7 +113,7 @@
           <p class="section-kicker">06 · Lifecycle</p>
           <h2>Data retention</h2>
           <p>The only explicit retention rule found in the reviewed code is that DM relay lookup mappings older than seven days are pruned when new mappings are saved. In-memory slur-filter counters expire after 15 minutes, and verification alert messages are scheduled for deletion after 10 minutes when deletion succeeds.</p>
-          <p>Configured allowlists, blacklists, administrator IDs, and other JSON configuration entries do not have a general automatic retention period. <strong>[OWNER: define and document retention periods for these records, console logs, and any server-specific logs before publication.]</strong></p>
+          <p>Configured allowlists, blacklists, administrator IDs, and other JSON configuration entries do not have an automatic expiry in the reviewed code. They remain in local JSON files until removed or changed by the operator. Retention of console and hosting-provider logs depends on the deployment environment and is not specified by the bot.</p>
           <p>Removing the bot from a server does not, based on the reviewed code, automatically erase local JSON records. A deletion request may be needed separately.</p>
         </section>
 
@@ -121,8 +121,8 @@
           <p class="section-kicker">07 · Disclosure</p>
           <h2>Sharing and disclosure</h2>
           <p>Colonel Hans relies on Discord's API and infrastructure to receive events and send responses. Information can therefore be transmitted to Discord and displayed to members or staff in the channels where the bot operates. The DM relay feature specifically sends permitted messages and attachments to its configured Discord staff channel.</p>
-          <p>No separate analytics, advertising, or external data-broker integration was identified in the reviewed source. The project includes optional AI and media dependencies; <strong>[OWNER: confirm whether any AI, media, or other external service is enabled in production and update this section if it sends user content or metadata outside Discord.]</strong></p>
-          <p>Information may also be disclosed when required by law or to protect the service, users, or a Discord community. The operator should document any such disclosure process.</p>
+          <p>No separate analytics, advertising, or external data-broker integration was identified in the reviewed source. The Word Chain feature may send a submitted word to dictionaryapi.dev for a dictionary lookup. Music search and playback use YouTube through play-dl. The project includes AI client dependencies, but the reviewed source does not show active calls to those clients. Provider services receive the requests made to them and may process associated technical information under their own terms and privacy practices.</p>
+          <p>Information may also be disclosed when required by law or to protect the service, users, or a Discord community.</p>
         </section>
 
         <section id="rights">
@@ -130,13 +130,13 @@
           <h2>User rights and data deletion</h2>
           <p>Where applicable law gives you rights to access, correct, or delete personal information, contact the operator using the details below. Include your Discord user ID, the server involved, the request you are making, and enough information to locate the record. Do not send a password or bot token.</p>
           <p>Server administrators may also request removal of server-specific configuration and records. The operator will assess requests, verify them appropriately, and explain any legal or operational reason a record must be retained. Discord content copied into a staff channel may also need to be deleted by the relevant server administrators.</p>
-          <p><strong>[OWNER: describe the identity-verification process, response timeline, and exact deletion steps before publication.]</strong></p>
+          <p>To request deletion, email the operator with your Discord user ID and the server involved. The operator may ask for additional information to locate the relevant records. There is no published response-time commitment; requests will be handled subject to applicable law and any legitimate need to retain information.</p>
         </section>
 
         <section id="children">
           <p class="section-kicker">09 · Age</p>
           <h2>Children's privacy</h2>
-          <p>Colonel Hans is intended to operate within Discord communities and Discord's applicable age requirements. The operator does not knowingly seek information from children outside those requirements. If you believe information has been processed in a way that raises a children's privacy concern, contact the operator promptly. The operator should obtain legal advice about any obligations that apply in the countries where the bot is offered.</p>
+          <p>Colonel Hans is intended to operate within Discord communities and Discord's applicable age requirements. The operator does not knowingly seek information from children outside those requirements. If you believe information has been processed in a way that raises a children's privacy concern, contact the operator promptly.</p>
         </section>
 
         <section id="changes">
@@ -150,11 +150,8 @@
           <h2>Contact information</h2>
           <p>For privacy questions, access requests, corrections, or deletion requests, contact:</p>
           <dl class="contact-list">
-            <div><dt>Responsible operator</dt><dd>[REPLACE: bot owner or legal operator]</dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:[REPLACE-BEFORE-PUBLISHING@example.com]">[REPLACE BEFORE PUBLISHING: official email]</a></dd></div>
-            <div><dt>Support server</dt><dd><a href="[REPLACE BEFORE PUBLISHING: HTTPS support-server invite]">[REPLACE BEFORE PUBLISHING: support server link]</a></dd></div>
-            <div><dt>Effective date</dt><dd>[REPLACE BEFORE PUBLISHING]</dd></div>
-            <div><dt>Last updated</dt><dd>[REPLACE BEFORE PUBLISHING]</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:abed.aymen@outlook.com">abed.aymen@outlook.com</a></dd></div>
+
           </dl>
         </section>
       </article>
@@ -163,8 +160,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>Colonel Hans</strong><br><span>Privacy Policy</span></p>
-      <p>© [REPLACE: year] [REPLACE: owner name]. Not affiliated with Discord Inc.</p>
+      <p><strong>Colonel Hans</strong><br><span>Privacy Policy · <a href="terms.html">Terms of Service</a></span></p>
+      <p>© 2026 Colonel Hans. Not affiliated with Discord Inc.</p>
       <a href="#main-content">Back to top ↑</a>
     </div>
   </footer>

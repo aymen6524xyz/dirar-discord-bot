@@ -176,36 +176,31 @@ Or for production:
 npm start
 ```
 
-## Privacy Policy Website
+## Legal Pages Website
 
-The repository root also contains a dependency-free, GitHub Pages-ready privacy
-policy website for Colonel Hans:
+The `site/` folder contains a dependency-free legal website for Colonel Hans,
+ready to deploy on Netlify:
 
-- `index.html` — policy page and table of contents.
-- `style.css` — responsive, accessible, dark-theme styling and print rules.
-- `script.js` — small progressive-enhancement script.
-- `404.html` — fallback page for GitHub Pages.
+- `site/index.html` — Privacy Policy and table of contents.
+- `site/terms.html` — Terms of Service and table of contents.
+- `site/style.css` — responsive, accessible, dark-theme styling and print rules.
+- `site/script.js` — small progressive-enhancement script.
+- `site/404.html` — not-found page.
 
-The policy contains bracketed placeholders that **must be reviewed and replaced
-before publication**, including the operator identity, contact details, dates,
-support-server link, retention decisions, and confirmation of any optional
-external services. The policy is based on the source code reviewed in this
-repository and is not legal advice.
+Both legal pages contain bracketed placeholders that **must be reviewed and
+replaced before publication**, including the operator identity, contact details,
+dates, support-server link, and confirmation of production features and
+integrations. The Privacy Policy is based on the source code reviewed in this
+repository. Neither page is legal advice; have the terms reviewed for the
+operator's circumstances and applicable law.
 
-### GitHub Pages deployment
+### Netlify deployment
 
-1. Create a **public** GitHub repository for the website.
-2. Upload `index.html`, `style.css`, `script.js`, `404.html`, and this
-   `README.md` to the repository root. Do not upload `.env`, bot tokens, API
-   keys, or database credentials.
-3. Open **Settings → Pages**.
-4. Under the build and deployment settings, select **Deploy from a branch**.
-5. Choose the `main` branch and the `/ (root)` directory.
-6. Select **Save**, then wait for GitHub Pages to publish the site.
-7. Open the published URL and verify every section, table-of-contents link,
-   contact link, 404 page, print layout, and mobile layout.
-8. Enter the published Privacy Policy URL in the Discord Developer Portal.
-
-Example URL format (replace the values; this is not a real URL):
-
-`https://OWNER.github.io/REPOSITORY/`
+1. In Netlify, create or open a site and choose manual deploy / drag and drop.
+2. Upload the `site/` folder. Its `index.html` is the published home page; the
+   Terms page and shared assets are included alongside it.
+3. Open the deployed URL and verify both legal pages, every section,
+   table-of-contents link, contact link, 404 page, print layout, and mobile
+   layout.
+4. Enter the published Privacy Policy URL in the Discord Developer Portal and
+   link the Terms of Service wherever users are asked to accept them.
